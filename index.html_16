@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Мой сайт - Модуль 2</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">Логотип</div>
+        <ul class="nav-links">
+            <li><a href="#">Главная</a></li>
+            <li><a href="#">Каталог</a></li>
+            <li><a href="#">Контакты</a></li>
+        </ul>
+        <button class="btn">Войти</button>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <h1>Добро пожаловать на наш сайт</h1>
+            <p>Современный веб-дизайн на Flexbox и CSS Grid</p>
+        </section>
+
+        <section class="showcase">
+            <div class="card">
+                <h3>Карточка 1</h3>
+                <p>Описание товара или услуги</p>
+            </div>
+            <div class="card">
+                <h3>Карточка 2</h3>
+                <p>Описание товара или услуги</p>
+            </div>
+            <div class="card">
+                <h3>Карточка 3</h3>
+                <p>Описание товара или услуги</p>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
